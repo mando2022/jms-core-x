@@ -1,4 +1,8 @@
-# Core-X REV28 QA for Windows x64
+# Core-X REV28 QA for Windows
+
+Choose the archive matching your Windows system type: `Windows-x64` for
+64-bit Intel/AMD systems or `Windows-x86` for 32-bit Intel/AMD systems.
+The release manifest records the architecture of the executable in this archive.
 
 Extract all files and run START-CORE-X-QA.cmd. Open http://127.0.0.1:8585
 on the same computer and create an administrator from the local setup page.
