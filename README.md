@@ -10,9 +10,11 @@
 
 Self-hosted network monitoring and device operations for local ISPs and network operators. Core-X combines discovery, inventory, topology, traffic, alerts, and maintenance in one web interface. The current source is **2.0.2 REV28**.
 
+Core-X identifies devices running **OpenWrt/LuCI**, **Realtek SDK**, **DD-WRT**, **Ubiquiti airOS (UBNT)**, and **MikroTik RouterOS**. It can also monitor other devices that respond to a configured reachability check (ping, TCP, or HTTP/S).
+
 - **Inventory and topology:** assign device roles, tags and sites; link upstream and downstream devices across sites; distinguish confirmed outages from devices that could be affected.
-- **Monitoring and notifications:** track reachability and traffic, investigate incidents, and deliver alerts through the in-app inbox or Telegram. The delivery queue exposes results and retries.
-- **Device operations:** manage supported OpenWrt, Realtek and RouterOS workflows. Reboot schedules target devices that belong to every selected group.
+- **Monitoring and notifications:** track reachability, investigate incidents, and deliver alerts through the in-app inbox or Telegram. For managed MikroTik devices, enable interface traffic monitoring via the RouterOS API. The delivery queue exposes results and retries.
+- **Device operations:** reboot compatible devices across all five families. Available maintenance actions depend on the model, firmware, and management services enabled on the device. Reboot schedules target devices that belong to every selected group.
 - **Recovery:** encrypted backup and restore, with automatic application restart after a confirmed restore.
 
 Core-X is built with Go, React, TypeScript, and SQLite. The full application targets **Windows x64**. The separate JMS license service runs on Windows or Linux. Npcap is used for Windows packet-capture discovery; it is not required to start Core-X.
