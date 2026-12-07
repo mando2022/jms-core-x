@@ -1,0 +1,11 @@
+
+.cxRebootOperations{padding:16px;border:1px solid var(--cx-border,rgba(148,163,184,.2));border-radius:14px;background:var(--cx-surface,rgba(15,23,42,.45));margin:12px 0;font-size:13px;overflow:hidden}
+.cxRebootOperationsHeader,.cxRebootAccessRow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cxRebootOperation{padding:10px 0;border-bottom:1px solid rgba(148,163,184,.15);margin-bottom:10px}
+.cxRebootOperation progress{width:100%;height:7px;accent-color:#38bdf8;margin-top:8px}
+.cxRebootOperations details{margin-top:12px}.cxRebootOperations summary{cursor:pointer;font-weight:600}
+.cxRebootOperationsHint{opacity:.7;font-size:12px}.cxRebootAccessList{max-height:320px;overflow:auto}
+.cxRebootAccessRow{padding:10px 0;border-top:1px solid rgba(148,163,184,.12)}.cxRebootAccessRow small{opacity:.6}
+.cxRebootOperationsError{color:#fda4af;padding:8px 0}
+
+.cxRebootSummary{text-decoration:none;color:inherit;transition:border-color .15s,background .15s}.cxRebootSummary strong{font-size:18px!important;line-height:1.3}.cxRebootSummary:focus-visible{outline:2px solid #38bdf8;outline-offset:3px}.cxRebootSummary:hover{border-color:#38bdf8}

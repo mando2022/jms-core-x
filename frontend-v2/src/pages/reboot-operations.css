@@ -1,0 +1,18 @@
+.cxRebootPage{display:grid;gap:18px;min-width:0;padding:8px 0}
+.cxRebootPageHeader{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cxRebootPage h1{font-size:26px;margin:8px 0}.cxRebootPage h2{font-size:17px;margin:0 0 12px}.cxRebootPage p{color:var(--cx-text-muted,#94a3b8);font-size:13px;line-height:1.6}
+.cxRebootPageActions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cxRebootPageLink{border:1px solid var(--cx-border,#334155);background:var(--cx-surface-soft,#111827);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-size:13px}
+.cxRebootPageSection{min-width:0;padding:20px;border:1px solid var(--cx-border,#334155);border-radius:16px;background:var(--cx-surface,rgba(15,23,42,.45))}
+.cxRebootPageTable{overflow:auto}.cxRebootPage table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}.cxRebootPage th{font-size:11px;text-transform:uppercase;color:var(--cx-text-muted,#94a3b8);letter-spacing:.5px}.cxRebootPage td,.cxRebootPage th{padding:12px 10px;border-bottom:1px solid var(--cx-border,rgba(148,163,184,.15));vertical-align:top}.cxRebootPage td small{display:block;opacity:.6;margin-top:4px}
+.cxRebootPage .cxRebootOperations{margin:0}.cxRebootPage a:focus-visible{outline:2px solid #38bdf8;outline-offset:3px}
+@media(max-width:600px){.cxRebootPageSection{padding:14px}.cxRebootPage table{min-width:620px}}
+
+.cxRebootScopePreview {margin:12px 0; padding:10px; border:1px solid var(--cx-border, #334155); border-radius:10px; font-size:12px;}
+.cxRebootScopePreview summary {cursor:pointer; font-weight:700;}
+.cxRebootScopePreview ul {max-height:180px; overflow:auto; padding-left:22px;}
+.cxRebootScopePreview li {padding:4px 0; overflow-wrap:anywhere;}
+.cxRebootWorkspaceDialog button {min-height:32px; padding:6px 10px; border:1px solid #475569; border-radius:8px; background:#172033; color:#e5e7eb; cursor:pointer;}
+.cxRebootWorkspaceDialog button:disabled {opacity:.45; cursor:not-allowed;}
+.cxRebootWorkspaceDialog button:focus-visible, .cxRebootScopePreview summary:focus-visible {outline:2px solid #60a5fa; outline-offset:3px;}
+.cxRebootWorkspaceDialog {color:#e5e7eb;}

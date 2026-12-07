@@ -1,0 +1,384 @@
+{
+  "dashboard": {
+    "health": {
+      "label": {
+        "no_data": "مفيش داتا",
+        "excellent": "تمام زي الفل",
+        "good": "كويس",
+        "needs_attention": "عايز متابعة",
+        "degraded": "الشبكة بتقع",
+        "critical": "الدنيا ولعت"
+      },
+      "hint": {
+        "core_missing": "مش لاقيين أجهزة الـ Core… اتأكد إنهم شغالين",
+        "critical": "الحق بسرعة… لازم تتصرف دلوقتي",
+        "degraded": "الخدمة اتأثرت… في حاجة مش مظبوطة",
+        "needs_attention": "في حاجات متعلقة… بصّ عليها",
+        "good": "في تحذيرات بسيطة… بس كله تحت السيطرة",
+        "excellent": "كله تمام… مفيش حاجة تقلق"
+      }
+    },
+    "operations": {
+      "eyebrow": "التشغيل والأتمتة",
+      "title": "مركز التحكم في العمليات",
+      "attention": "يحتاج متابعة",
+      "running": "الأتمتة تعمل",
+      "ready": "جاهز",
+      "reserved": "أجهزة محجوزة",
+      "controlled_now": "محميّة من تداخل الأوامر",
+      "active_batches": "عمليات جماعية نشطة",
+      "auto_on": "إعادة التشغيل التلقائية مفعلة",
+      "auto_off": "إعادة التشغيل التلقائية متوقفة",
+      "reconcile": "مزامنة خلفية",
+      "background_sync": "طابور مزامنة المراقبة",
+      "attention_items": "عناصر تحتاج متابعة",
+      "last24h": "أخطاء / توقف / حظر",
+      "managed": "الأجهزة المُدارة",
+      "topology": "الطوبولوجيا",
+      "incidents": "الحوادث",
+      "automation": "الأتمتة",
+      "control_ready": "جاهز للتحكم",
+      "control_profiles": "أجهزة عليها بروفايل تحكم شغال"
+    }
+  },
+  "error": {
+    "invalid_ip": "ركز شوية… صيغة الـ IP مش مظبوطة"
+  },
+  "ui": {
+    "language": "اللغة"
+  },
+  "validation": {
+    "mac_required": "لازم تكتب الـ MAC الأول",
+    "ip_required": "اكتب الـ IP الأول",
+    "ip_invalid": "ركز شوية… صيغة الـ IP مش مظبوطة",
+    "role_required": "اختار الدور/الصلاحية الأول",
+    "location_required": "اختار المكان الأول",
+    "mac_required_short": "لازم MAC",
+    "already_managed": "ده متضاف قبل كده",
+    "add_to_managed": "ضيفه لأجهزة الشبكة"
+  },
+  "management": {
+    "title": "بيانات الدخول للإدارة",
+    "optional": "اختيارية. مراقبة الجهاز لا تعتمد على بيانات التحكم.",
+    "loading": "جارٍ تحميل إعدادات الدخول المحفوظة…",
+    "save": "حفظ بيانات الإدارة",
+    "saving": "جارٍ الحفظ…",
+    "security": "هوية الاتصال بالجهاز",
+    "ssh_key": "مفتاح SSH",
+    "https_cert": "شهادة HTTPS",
+    "not_pinned": "لم يتم تعلمها بعد",
+    "reset": "إعادة تعلّم الهوية",
+    "auto_tofu": "يتعلمها Core-X تلقائيًا في أول اتصال ناجح، وبعدها تكون الاتصالات العادية بدون أسئلة."
+  },
+  "status": {
+    "healthy": "تمام",
+    "error": "ERROR",
+    "unknown": "مش معروف",
+    "stale": "الداتا قديمة",
+    "configured": "متظبط",
+    "not_configured": "لسه مش متظبط",
+    "enabled": "شغال",
+    "disabled": "واقف",
+    "pinned": "متوثّق",
+    "pending": "لسه بيتعلّم",
+    "monitoring": "المراقبة",
+    "source_error": "مشكلة في المصدر",
+    "ready": "جاهز",
+    "not_ready": "مش جاهز",
+    "credentials": "بيانات الدخول"
+  },
+  "managed": {
+    "title": "أجهزة الشبكة المُدارة",
+    "subtitle": "كل الأجهزة المعتمدة والمراقبة والتحكم الآمن في مكان واحد.",
+    "control": "أمان التحكم",
+    "inventory": "قائمة الأجهزة هي المرجع",
+    "required": "Role + Location لازم يكونوا موجودين",
+    "freshness": "هتشوف لو داتا المراقبة قديمة أو مش موجودة"
+  },
+  "automationUx": {
+    "title": "أتمتة الحوادث",
+    "subtitle": "حدد إمتى Core-X يفتح Incident أو يقفلها، وكل قواعد الأمان قدامك.",
+    "policy": "سياسة الأتمتة",
+    "safe_off": "الأتمتة الآمنة واقفة",
+    "active": "الأتمتة شغالة",
+    "review": "راجع التغييرات قبل الحفظ"
+  },
+  "groupsUx": {
+    "title": "المجموعات وقدرات التحكم",
+    "subtitle": "الـ Roles والـ Locations والـ Firmware والـ Tags هما أساس التصنيف والمراقبة والتحكم.",
+    "capability": "قدرة التحكم للفيرموير",
+    "methods": "طرق التنفيذ",
+    "verification": "التحقق",
+    "credentials": "بيانات الدخول الافتراضية"
+  },
+  "notificationsUx": {
+    "title": "الإشعارات",
+    "subtitle": "إشعارات Core-X وTelegram مع حماية الـ Bot Token.",
+    "telegram_ready": "Telegram متظبط",
+    "telegram_missing": "Telegram محتاج Bot Token",
+    "secret_note": "الـ Bot Token المحفوظ مش بيرجع من الـ API. سيب الخانة فاضية علشان تفضل القيمة الحالية."
+  },
+  "managementUx": {
+    "secure_context": "جلسة Core-X آمنة",
+    "insecure_context": "Core-X مفتوح HTTP",
+    "identity_pinned": "الهوية متوثقة",
+    "identity_pending": "لسه بيتعلم الهوية",
+    "identity_help": "بعد أول اتصال موثوق، Core-X بيرفض أي تغيير صامت في مفتاح SSH أو شهادة HTTPS."
+  },
+  "monitoringUx": {
+    "label": "داتا المراقبة",
+    "no_recent": "مفيش عينة مراقبة حديثة",
+    "source_failed": "Core-X معرفش يحمّل مصدر المراقبة",
+    "no_data": "لسه مفيش داتا مراقبة",
+    "last_probe": "آخر فحص",
+    "data": "داتا المراقبة"
+  },
+  "rebootUx": {
+    "preflight_title": "فحص قبل الريستارت التلقائي",
+    "safety_gates": "بوابات الأمان",
+    "immutable": "لقطة ثابتة قبل التنفيذ",
+    "reservations": "حجز الأجهزة شغال",
+    "topology_order": "الترتيب حسب التوبولوجي",
+    "preflight_execution": "فحص قبل التنفيذ",
+    "no_guessed_credentials": "مفيش تخمين لبيانات الدخول",
+    "control_ready": "التحكم جاهز",
+    "verification_required": "لازم التحقق ينجح"
+  },
+  "uxR7": {
+    "managed_kpis": {
+      "managed": "الأجهزة المُدارة",
+      "total_inventory": "إجمالي الأجهزة",
+      "visible": "الظاهر",
+      "active_filter": "فلتر شغال",
+      "active_filters": "فلاتر شغالة",
+      "no_filters": "مفيش فلاتر شغالة",
+      "monitoring_fresh": "المراقبة حديثة",
+      "current_monitoring": "بيانات المراقبة حديثة",
+      "needs_attention": "محتاج متابعة",
+      "attention_hint": "قديم / غير معروف / خطأ في المصدر"
+    },
+    "smart_targeting": "استهداف ذكي",
+    "classification_control": "التصنيف والتحكم",
+    "group_inventory": "ملخص الجروبات",
+    "total": "الإجمالي",
+    "roles": "الأدوار",
+    "locations": "اللوكيشنات",
+    "firmware": "الفيرموير",
+    "tags": "التاجات"
+  },
+  "d1": {
+    "accessDenied": "الوصول غير مسموح",
+    "accessDeniedHint": "لا يملك حسابك صلاحية فتح هذه الصفحة.",
+    "backDashboard": "العودة إلى لوحة التحكم",
+    "confirmTitle": "تأكيد الإجراء",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "enterValue": "أدخل القيمة",
+    "continue": "متابعة"
+  },
+  "product": {
+    "platform": "منصة",
+    "tagline": "منصة احترافية لذكاء الشبكات وإدارتها",
+    "summary": "Core-X منصة احترافية من تطوير JMS للرؤية المركزية ومراقبة الشبكات واكتشاف الأجهزة وفهم البنية الطوبولوجية والتحكم التشغيلي والأتمتة وإدارة الحوادث والبنية التحتية.",
+    "capabilities": "القدرات الرئيسية",
+    "discovery": "اكتشاف الشبكات الذكي",
+    "management": "إدارة الأجهزة",
+    "monitoring": "مراقبة التوفر",
+    "topology": "طوبولوجيا الشبكة",
+    "geography": "التنظيم الجغرافي",
+    "automation": "الأتمتة التشغيلية",
+    "incidents": "متابعة الحوادث",
+    "notifications": "إدارة الإشعارات",
+    "access": "إدارة الوصول الآمن",
+    "backup": "النسخ الاحتياطي والاستعادة",
+    "companyDescription": "تطوّر JMS برمجيات احترافية لتشغيل البنية التحتية بوضوح وموثوقية.",
+    "developedBy": "من تطوير JMS",
+    "developerRole": "المؤسس والمطور ومهندس النظام",
+    "engineeredBy": "صممه Abo Jaser",
+    "version": "الإصدار",
+    "license": "ترخيص المنتج",
+    "licenseTitle": "ترخيص Core-X",
+    "licenseUnavailable": "لم تُرفق اتفاقية الترخيص المعتمدة ضمن حزمة هذا الإصدار. تواصل مع JMS للحصول على الاتفاقية الرسمية.",
+    "backAbout": "العودة إلى حول المنتج",
+    "licenseLoading": "جارى تحميل الترخيص…",
+    "licenseState": "الحالة",
+    "licensePlan": "الخطة",
+    "licenseId": "رقم الترخيص",
+    "licenseHost": "معرف الجهاز",
+    "licenseExpires": "انتهاء الترخيص / التجربة",
+    "licenseLease": "المتبقى للعمل من غير نت",
+    "licenseLastVerified": "آخر تحقق من الإنترنت",
+    "licenseExecution": "التحكم التشغيلى",
+    "licenseAllowed": "مسموح",
+    "licenseRestricted": "متوقف",
+    "licenseActivation": "التفعيل والتحقق",
+    "licenseActivationHint": "أول تفعيل محتاج اتصال بسيرفر الترخيص. بعد التحقق Core-X يقدر يشتغل من غير نت لحد انتهاء مهلة الترخيص الموقعة فقط.",
+    "licenseActivationCode": "كود التفعيل",
+    "licenseActivationOptional": "اختيارى لو الفترة التجريبية بتتفعل تلقائى",
+    "licenseActivate": "تفعيل / تطبيق الكود",
+    "licenseVerifyNow": "تحقق دلوقتى",
+    "licensePolicy": "التجربة: 6 شهور · المدفوع: شهرى أو سنوى · من غير نت: بحد أقصى 6 أيام",
+    "licenseUpdated": "الترخيص اتحدث بنجاح.",
+    "licenseVerified": "تم التحقق من الترخيص بنجاح.",
+    "licenseBadgeLocked": "الترخيص متوقف",
+    "licenseBadgeCheck": "راجع الترخيص",
+    "licenseBadgeTrial": "فترة تجريبية",
+    "licenseAdminRequired": "لازم صلاحية Admin علشان تفعّل الترخيص أو تعمل تحقق يدوى."
+  },
+  "nav": {
+    "traffic": "مراقبة حركة البيانات"
+  },
+  "traffic": {
+    "eyebrow": "مراقبة الشبكة",
+    "title": "مراقبة حركة البيانات",
+    "subtitle": "مراقبة احترافية للاستهلاك والسعات والباقات مرتبطة مباشرة بأجهزة MikroTik المُدارة داخل Core-X.",
+    "period": "فترة التقرير",
+    "periods": {
+      "24h": "آخر 24 ساعة",
+      "7d": "آخر 7 أيام",
+      "30d": "آخر 30 يومًا",
+      "today": "النهارده",
+      "month": "الشهر الحالي",
+      "custom": "فترة مخصصة"
+    },
+    "roles": {
+      "aggregation": "تجميع الإنترنت / لود بالانس",
+      "switch": "سويتش MikroTik",
+      "server": "راوتر التوزيع الأساسي"
+    },
+    "purposes": {
+      "uplink": "خط إنترنت",
+      "egress": "خروج الشبكة",
+      "switch_port": "منفذ سويتش",
+      "observe": "مراقبة فقط"
+    },
+    "actions": {
+      "collect_now": "جمع الآن",
+      "save_device": "حفظ ملف المراقبة",
+      "discover_interfaces": "اكتشاف الواجهات",
+      "save": "حفظ"
+    },
+    "device": {
+      "title": "جهاز مُدار",
+      "help": "لا يمكن تفعيل مراقبة الترافيك إلا لجهاز موجود بالفعل ضمن أجهزة الشبكة المُدارة.",
+      "managed_device": "الجهاز المُدار",
+      "monitoring_role": "دور المراقبة",
+      "poll_interval": "فاصل الجمع",
+      "enabled": "تفعيل جمع الترافيك المستمر",
+      "no_ip": "لا يوجد IPv4",
+      "collector_source": "مصدر الجمع",
+      "collector": "طريقة الجمع",
+      "collector_value": "RouterOS Native API",
+      "collector_security": "مراقبة الترافيك بتستخدم RouterOS API الأصلي مباشرة على TCP والبورت الافتراضي 8728، ومش محتاجة إعداد شهادة. استخدمها جوه شبكة إدارة موثوقة فقط؛ جمع الترافيك مش بيستخدم إدارة الويب أو SSH.",
+      "api_port": "بورت API"
+    },
+    "overview": {
+      "title": "نظرة عامة على الترافيك",
+      "help": "ملخص النطاق المُراقب للجهاز والفترة المحددة.",
+      "monitored_interfaces": "الواجهات المُراقبة",
+      "total_usage": "إجمالي البيانات",
+      "aggregate_rate": "معدل السحب الحالي",
+      "peak_rate": "أعلى معدل",
+      "combined_uplink_usage": "إجمالي استهلاك خطوط الدخول",
+      "combined_uplink_rate": "إجمالي السحب الحالي للخطوط",
+      "egress_usage": "إجمالي خروج الشبكة",
+      "port_traffic": "إجمالي حركة البورتات المُراقبة",
+      "combined_port_rate": "إجمالي الحمل الحالي للبورتات",
+      "server_uplink_usage": "استهلاك وصلة السيرفر",
+      "server_uplink_rate": "سرعة وصلة السيرفر"
+    },
+    "interfaces": {
+      "title": "مراقبة الواجهات",
+      "aggregation_help": "صنّف الوصلات الفعلية كخطوط إنترنت أو خروج للشبكة أو مراقبة فقط.",
+      "switch_help": "اختر منافذ السويتش لقياس إجمالي البيانات ومتوسط السحب والحمل الحالي.",
+      "empty": "اكتشف الواجهات لبدء إعداد المراقبة.",
+      "plan_note": "إعدادات الباقة والتجديد تخص خطوط الإنترنت فقط. يصدر Core-X تنبيهًا داخليًا عند وصول المتبقي إلى 10% ثم 5%.",
+      "server_help": "مراقبة وصلات الرفع والخروج والواجهات على سيرفرات MikroTik من غير حساب على مستوى العملاء في المرحلة دي."
+    },
+    "analytics": {
+      "title": "تحليل الاستهلاك والسعة",
+      "help": "الإجماليات والمعدلات محسوبة من فروق العدادات التاريخية مع التعامل مع إعادة ضبط عدادات RouterOS.",
+      "empty": "لا توجد عينات مجمعة بعد للواجهات المُراقبة."
+    },
+    "columns": {
+      "interface": "الواجهة",
+      "monitor": "مراقبة",
+      "purpose": "الغرض",
+      "label": "الاسم / الشركة",
+      "plan": "حجم الباقة",
+      "capacity": "سعة الخط",
+      "renewal": "يوم التجديد",
+      "action": "إجراء"
+    },
+    "placeholders": {
+      "label": "اسم تشغيلي",
+      "provider": "الشركة / الخط"
+    },
+    "metrics": {
+      "total": "إجمالي البيانات",
+      "average": "متوسط السحب",
+      "current": "السحب الحالي",
+      "peak": "أعلى سحب",
+      "capacity_utilization": "نسبة استخدام السعة",
+      "plan_used": "المستهلك من الباقة",
+      "remaining": "المتبقي",
+      "renewal_cycle": "الدورة {{start}} ← {{end}}",
+      "samples": "{{count}} عينة",
+      "counter_resets": "تم التعامل مع {{count}} إعادة ضبط للعداد",
+      "daily_average": "متوسط الاستهلاك اليومي",
+      "daily_budget": "الميزانية اليومية حتى التجديد",
+      "projected_exhaustion": "التوقيت المتوقع لانتهاء الباقة",
+      "provider_remaining": "المتبقي المعلن من الشركة",
+      "variance": "فرق المطابقة",
+      "received": "البيانات المستلمة",
+      "sent": "البيانات المرسلة",
+      "provider_estimated_now": "الرصيد التقديري الحالي عند الشركة",
+      "balance_as_of": "متسجل {{date}}"
+    },
+    "status": {
+      "configured": "مُعد",
+      "not_configured": "غير مُعد",
+      "up": "يعمل",
+      "down": "متوقف",
+      "unknown": "غير معروف"
+    },
+    "messages": {
+      "device_saved": "تم حفظ ملف المراقبة.",
+      "interfaces_loaded": "تم تحميل واجهات RouterOS.",
+      "sample_saved": "تم جمع عينة الترافيك.",
+      "interface_saved": "تم حفظ إعدادات مراقبة {{name}}."
+    },
+    "errors": {
+      "load": "مراقبة الترافيك",
+      "save": "فشل الحفظ",
+      "connection": "فشل الاتصال بالجهاز",
+      "poll": "فشل جمع الترافيك"
+    },
+    "forecast": {
+      "on_track": "ضمن المعدل",
+      "at_risk": "قد تنتهي مبكرًا",
+      "insufficient_data": "جارٍ بناء خط أساس"
+    },
+    "fields": {
+      "plan_quota": "إجمالي الباقة",
+      "quota_meter": "طريقة احتساب الباقة",
+      "provider_remaining": "المتبقي المعلن من الشركة",
+      "from": "من",
+      "to": "إلى",
+      "alert_thresholds": "تنبيهات الرصيد المتبقي"
+    },
+    "quota_meter": {
+      "total": "RX + TX",
+      "rx": "RX فقط",
+      "tx": "TX فقط"
+    },
+    "reconciliation": {
+      "matched": "متطابق",
+      "difference": "يوجد فرق"
+    },
+    "balance_source": {
+      "calculated": "محسوب من قياسات Core-X",
+      "provider_anchor": "رصيد الشركة المرجعي + استهلاك Core-X"
+    }
+  }
+}

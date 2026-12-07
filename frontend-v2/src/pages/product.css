@@ -1,0 +1,18 @@
+.cxProductPage{max-width:1050px;margin:0 auto;padding:clamp(18px,4vw,44px);display:grid;gap:20px;color:#e2e8f0}
+.cxProductHero{padding:clamp(26px,5vw,60px);border:1px solid #334155;border-radius:24px;background:linear-gradient(135deg,#152743,#0b1220 70%)}
+.cxProductHero h1{font-size:clamp(3rem,8vw,6rem);letter-spacing:-.05em;line-height:1.1;margin:18px 0}
+.cxProductHero p{max-width:760px;line-height:1.7;color:#cbd5e1}
+.cxProductLead{font-size:clamp(1.2rem,3vw,2rem);font-weight:600;color:#f8fafc!important}
+.cxProductCard{padding:clamp(20px,3vw,30px);border:1px solid #334155;border-radius:18px;background:#0b1220;line-height:1.7}
+.cxProductCard h2{font-size:1.4rem;margin:0 0 12px}.cxProductCard h1{font-size:2rem;margin:0 0 12px}
+.cxProductCapabilities{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.cxProductCapabilities li{padding:10px 12px;border-radius:9px;background:#16243b}
+.cxProductColumns{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.cxProductMeta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.cxLicenseHeader{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.cxLicenseHeader p{margin:0;color:#94a3b8}.cxLicenseHeader h1{margin-bottom:5px}
+.cxLicenseGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.cxLicenseGrid>div{padding:13px 14px;border:1px solid #23324a;border-radius:12px;background:#101a2c;display:grid;gap:5px;min-width:0}
+.cxLicenseGrid span{font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:#94a3b8}.cxLicenseGrid strong{overflow-wrap:anywhere;color:#f8fafc}
+.cxLicenseReason{margin:16px 0 0;padding:11px 13px;border-radius:10px;background:#111d31;color:#cbd5e1}.cxLicenseWarn{border:1px solid #854d0e}
+.cxLicenseError{border-color:#7f1d1d;color:#fecaca;background:#2b1218}.cxLicenseActions{display:grid;gap:14px}.cxLicenseButtons{display:flex;gap:10px;flex-wrap:wrap}

@@ -1,263 +1,53 @@
-# ⚡ JMS Core X
+# Core-X for JMS
 
-### Network Discovery • Diagnostics • Monitoring Core
+Self-hosted network monitoring and device operations for local ISPs and network operators. Core-X combines discovery, inventory, topology, traffic, alerts, and maintenance in one web interface. The current source is **2.0.2 REV28**.
 
-**JMS Core X** is a modular network discovery and diagnostics engine written in Go.
+- **Inventory and topology:** assign device roles, tags and sites; link upstream and downstream devices across sites; distinguish confirmed outages from devices that could be affected.
+- **Monitoring and notifications:** track reachability and traffic, investigate incidents, and deliver alerts through the in-app inbox or Telegram. The delivery queue exposes results and retries.
+- **Device operations:** manage supported OpenWrt, Realtek and RouterOS workflows. Reboot schedules target devices that belong to every selected group.
+- **Recovery:** encrypted backup and restore, with automatic application restart after a confirmed restore.
 
-It is designed as a foundation for discovering network devices, collecting runtime information, performing connectivity diagnostics, processing network state changes, and building higher-level monitoring and management systems.
+Core-X is built with Go, React, TypeScript, and SQLite. The full application targets **Windows x64**. The separate JMS license service runs on Windows or Linux. Npcap is used for Windows packet-capture discovery; it is not required to start Core-X.
 
-> **Discover. Diagnose. Understand the Network.**
+## Build and try it from source
 
----
+Install **Go 1.27.4**, the **Node.js 22.23.5** version in [`frontend-v2/.nvmrc`](frontend-v2/.nvmrc), and **PowerShell 7**. In PowerShell:
 
-## 🚀 Overview
-
-JMS Core X is built around a modular architecture where individual subsystems can operate independently while being coordinated through a central runtime orchestrator.
-
-The project currently includes components for:
-
-* 🌐 Network Discovery
-* 📡 Device Detection
-* 🩺 ICMP / Auto-Ping Diagnostics
-* 🔄 Runtime Orchestration
-* 📊 Unified Network Snapshots
-* 🕓 History Tracking
-* ⚡ Event Processing
-* 🚨 Alert Infrastructure
-* 🔌 API Integration
-* 🔁 WebSocket Support
-* 🗄️ Database / State Management
-* 🔍 Raw Network Snapshot Processing
-
----
-
-## 🧠 Architecture
-
-```text
-                 ┌─────────────────────┐
-                 │     JMS Core X      │
-                 └──────────┬──────────┘
-                            │
-                    Runtime Orchestrator
-                            │
-          ┌─────────────────┼─────────────────┐
-          │                 │                 │
-      Discovery        Diagnostics        Unified State
-          │                 │                 │
-          └─────────────────┼─────────────────┘
-                            │
-                     Network Snapshot
-                            │
-          ┌─────────────────┼─────────────────┐
-          │                 │                 │
-       Events            History           Alerts
-          │
-          ├──────── API
-          └──────── WebSocket
-```
-
-The architecture is intentionally modular so individual services can evolve without tightly coupling the entire system.
-
----
-
-## 🩺 Diagnostics
-
-The current runtime includes the **Diagnostics Layer** with Auto-Ping support.
-
-The runtime orchestrator periodically executes connectivity diagnostics and provides the base for future device-health monitoring.
-
-```text
-Device Discovered
-       ↓
-Diagnostics Job
-       ↓
-ICMP Probe
-       ↓
-Reachability Result
-       ↓
-Runtime / Network State
-```
-
----
-
-## 📁 Project Structure
-
-```text
-jms-core-x/
-│
-├── cmd/
-│   └── server/
-│       └── main.go
-│
-├── internal/
-│   ├── alerts/
-│   ├── api/
-│   ├── bootstrap/
-│   ├── change/
-│   ├── core/
-│   ├── db/
-│   ├── discovery/
-│   ├── events/
-│   ├── history/
-│   ├── rawsnapshot/
-│   ├── runtime/
-│   ├── unified/
-│   └── ws/
-│
-├── go.mod
-├── go.sum
-└── README.md
-```
-
----
-
-## 🛠️ Technology
-
-![Go](https://img.shields.io/badge/Go-1.21-00ADD8?logo=go\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Networking-FCC624?logo=linux\&logoColor=black)
-![Status](https://img.shields.io/badge/Status-Development-orange)
-
-Core technologies include:
-
-* **Go 1.21**
-* `gopacket`
-* `gorilla/mux`
-* `gorilla/websocket`
-* `golang.org/x/net`
-* `golang.org/x/sys`
-
----
-
-## ⚙️ Build
-
-Clone the repository:
-
-```bash
+```powershell
 git clone https://github.com/mando2022/jms-core-x.git
 cd jms-core-x
+pwsh -NoProfile -File .\scripts\Build-CoreX-QA.ps1
 ```
 
-Download dependencies:
+Extract the complete `release/CoreX-JMS-REV28-Windows-x64-QA-ONLY.zip`, run `START-CORE-X-QA.cmd`, then open <http://127.0.0.1:8585> on that Windows PC and create an administrator. This package is for local source testing. It listens only on loopback, uses a separate QA data directory, and starts with announcement discovery disabled.
 
-```bash
-go mod download
+## Build the licensed Windows distribution
+
+Run this separately with the JMS issuer's actual HTTPS address and the matching **public** Ed25519 verification key:
+
+```powershell
+$IssuerUrl = Read-Host 'JMS issuer HTTPS base URL'
+$PublicKey = (Get-Content -Raw -LiteralPath 'C:\CoreX-License\keys\license_signing_public.key').Trim()
+.\scripts\Build-CoreX-Public.ps1 -LicenseServerUrl $IssuerUrl -LicensePublicKey $PublicKey
 ```
 
-Build JMS Core X:
+Once activated, the official distribution provides **six calendar months free** starting at the first successful online activation. After expiry, a JMS activation code is required for monitoring and device operations. Administrators can still read and back up existing data. The private signing key stays on the issuer. See the [release guide](scripts/README-RELEASE.md) and [issuer operations](COREX_FIX7_LICENSE_SERVER_DEPLOYMENT.md).
 
-```bash
-go build -o jms-core-x ./cmd/server
+## Build verification and development
+
+[GitHub Actions](.github/workflows/windows-build.yml) checks the public source on
+Windows. It runs Go vet, builds the TypeScript frontend and both executables,
+and packages the local QA client. From the repository root on Windows:
+
+```powershell
+go vet ./cmd/... ./internal/...
+npm --prefix frontend-v2 ci
+npm --prefix frontend-v2 run build
 ```
 
-Run:
+The public tree contains the application and build tooling. JMS maintains the
+device fixtures, integration tests and operational test data separately.
 
-```bash
-./jms-core-x
-```
+For layout and frontend development, see [frontend-v2/README.md](frontend-v2/README.md). To configure geographic map tiles, see [GEO_TILE_DEPLOYMENT.md](GEO_TILE_DEPLOYMENT.md).
 
-Or run directly:
-
-```bash
-go run ./cmd/server
-```
-
----
-
-## 🖥️ Runtime
-
-A normal startup follows the core lifecycle:
-
-```text
-Bootstrap
-    ↓
-Core Init
-    ↓
-Core Start
-    ↓
-Diagnostics Layer
-    ↓
-Runtime Orchestrator
-    ↓
-JMS Core X Running
-```
-
-Shutdown is handled gracefully through `SIGINT` / `SIGTERM`.
-
-```bash
-CTRL+C
-```
-
-causes the runtime orchestrator and core layers to shut down cleanly.
-
----
-
-## 🔐 Permissions
-
-Some network discovery and ICMP functionality may require additional operating-system privileges depending on the platform and network configuration.
-
-On Linux, raw network operations may require elevated capabilities or privileges.
-
----
-
-## 🧩 Design Goals
-
-JMS Core X is being developed around several principles:
-
-**Modularity**
-Each network subsystem should remain independently maintainable.
-
-**Runtime Safety**
-Services should start, operate, and shut down predictably.
-
-**Extensibility**
-New discovery methods, diagnostics, APIs, and monitoring systems can be added without redesigning the core.
-
-**Network Visibility**
-Transform low-level network information into a unified representation of devices and connectivity.
-
-**Evidence First**
-Network state should be determined from observable runtime information rather than assumptions.
-
----
-
-## 🔭 Project Direction
-
-JMS Core X is intended to evolve into a broader network intelligence and management core capable of combining:
-
-```text
-Discovery
-   +
-Diagnostics
-   +
-Device State
-   +
-Events
-   +
-History
-   +
-Monitoring
-   +
-Management
-```
-
-into one unified system.
-
----
-
-## 👨‍💻 Author
-
-### Abo Jasser
-
-Embedded Systems • Firmware • Linux • Networking • Reverse Engineering
-
-**J-M-S / JMS OS**
-
-```text
->_ DEV • BUILD • REVERSE • EXPLORE
-```
-
----
-
-### ⚡ JMS Core X
-
-**Built to discover what is really happening on the network.**
+Project by **Abo Jaser · JMS**. This repository contains source code; third-party license notices are in [scripts/THIRD-PARTY-NOTICES.txt](scripts/THIRD-PARTY-NOTICES.txt).

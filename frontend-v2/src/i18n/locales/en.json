@@ -1,0 +1,426 @@
+{
+  "app": {
+    "company": "JMS",
+    "product": "Core-X",
+    "tagline": "Network Operations Console"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "trusted": "Managed Network Devices",
+    "detected": "Detected Devices",
+    "discovery": "Discovery",
+    "settings": "Settings",
+    "groups": "Groups",
+    "ping": "Ping",
+    "automation": "Automation",
+    "notifications": "Notifications",
+    "audit": "Audit",
+    "system": "System",
+    "users": "Users",
+    "alerts": "Alerts",
+    "incidents": "Incidents",
+    "topology": "Topology",
+    "readiness": "Readiness",
+    "alert_setup": "Alert Setup",
+    "password": "Password",
+    "backup_restore": "Backup & Restore",
+    "network_diagnostics": "Network Diagnostics",
+    "about": "About",
+    "traffic": "Traffic Monitoring"
+  },
+  "ui": {
+    "close": "Close",
+    "close_navigation": "Close navigation",
+    "menu": "Menu",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "overview": "Overview",
+    "system_health": "System Health",
+    "system_status": "System Status",
+    "refresh": "Refresh",
+    "auto_refresh": "Auto-refresh",
+    "last_update": "Last update",
+    "uptime": "Uptime",
+    "online_total": "Online / Total",
+    "offline_devices": "Offline devices",
+    "active_incidents": "Active incidents",
+    "unread_notifications": "Unread notifications",
+    "action_required": "Action required",
+    "scroll_to_top_affected": "Scroll to Top affected devices",
+    "health": {
+      "label": {
+        "no_data": "No data",
+        "excellent": "Excellent",
+        "good": "Good",
+        "needs_attention": "Needs attention",
+        "degraded": "Degraded",
+        "critical": "Critical"
+      },
+      "hint": {
+        "core_missing": "Core role devices not found",
+        "critical": "Immediate action required",
+        "degraded": "Service quality impacted",
+        "needs_attention": "Review pending items",
+        "good": "Minor warnings detected",
+        "excellent": "All systems normal"
+      }
+    },
+    "subtitle": "Core-X network operations overview",
+    "online": "Online",
+    "offline": "Offline",
+    "loops": "Loops",
+    "incidents": "Incidents",
+    "detected": "Detected",
+    "core_devices": "of {{total}} core devices",
+    "connectivity_review": "requires connectivity review",
+    "not_managed_count": "{{count}} not managed",
+    "active_operational_incidents": "active operational incidents",
+    "awaiting_management": "awaiting management",
+    "operations": {
+      "eyebrow": "Operations & Automation",
+      "title": "Operations Control Center",
+      "attention": "Attention",
+      "running": "Automation running",
+      "ready": "Ready",
+      "reserved": "Reserved devices",
+      "controlled_now": "protected from overlapping actions",
+      "active_batches": "Active batches",
+      "auto_on": "Auto-Reboot enabled",
+      "auto_off": "Auto-Reboot disabled",
+      "reconcile": "Background reconcile",
+      "background_sync": "monitoring sync queue",
+      "attention_items": "Attention items",
+      "last24h": "errors / interrupted / blocked",
+      "managed": "Managed Devices",
+      "topology": "Topology",
+      "incidents": "Incidents",
+      "automation": "Automation",
+      "control_ready": "Control capable",
+      "control_profiles": "managed devices with an enabled control profile"
+    }
+  },
+  "management": {
+    "title": "Management Access",
+    "optional": "Optional. Device monitoring never depends on these credentials.",
+    "loading": "Loading saved access settings…",
+    "save": "Save Management Access",
+    "saving": "Saving…",
+    "security": "Management identity",
+    "ssh_key": "SSH host key",
+    "https_cert": "HTTPS certificate",
+    "not_pinned": "Not learned yet",
+    "reset": "Reset trust",
+    "auto_tofu": "Learned automatically on the first successful connection; normal reconnects are silent."
+  },
+  "status": {
+    "healthy": "HEALTHY",
+    "error": "ERROR",
+    "unknown": "UNKNOWN",
+    "stale": "STALE",
+    "configured": "Configured",
+    "not_configured": "Not configured",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "pinned": "Pinned",
+    "pending": "Pending",
+    "monitoring": "MONITORING",
+    "source_error": "SOURCE ERROR",
+    "ready": "READY",
+    "not_ready": "NOT READY",
+    "credentials": "Credentials"
+  },
+  "managed": {
+    "title": "Managed Network Devices",
+    "subtitle": "Manage approved devices, classification, monitoring and safe device actions.",
+    "control": "Control safety",
+    "inventory": "Inventory authoritative",
+    "required": "Role + Location required",
+    "freshness": "Monitoring freshness visible"
+  },
+  "automationUx": {
+    "title": "Incident Automation",
+    "subtitle": "Control when Core-X opens or resolves incidents. Safety guards stay explicit and reviewable.",
+    "policy": "Automation policy",
+    "safe_off": "Safe automation is off",
+    "active": "Automation enabled",
+    "review": "Review changes before save"
+  },
+  "groupsUx": {
+    "title": "Groups & Capabilities",
+    "subtitle": "Roles, Locations, Firmware and Tags define how devices are classified, monitored and controlled.",
+    "capability": "Firmware control capability",
+    "methods": "Methods",
+    "verification": "Verification",
+    "credentials": "Default access"
+  },
+  "notificationsUx": {
+    "title": "Notifications",
+    "subtitle": "In-app alerts and Telegram delivery with protected secret handling.",
+    "telegram_ready": "Telegram configured",
+    "telegram_missing": "Telegram needs a bot token",
+    "secret_note": "The saved bot token is never returned by the API. Leave the field blank to keep it unchanged."
+  },
+  "managementUx": {
+    "secure_context": "Secure Core-X session",
+    "insecure_context": "Core-X is open over HTTP",
+    "identity_pinned": "Identity pinned",
+    "identity_pending": "TOFU pending",
+    "identity_help": "Pinned identities protect normal reconnects from silent SSH/HTTPS identity changes."
+  },
+  "monitoringUx": {
+    "label": "Monitoring data",
+    "no_recent": "No recent monitoring sample",
+    "source_failed": "Monitoring source could not be loaded",
+    "no_data": "No monitoring data is available yet",
+    "last_probe": "Last Probe",
+    "data": "Monitoring Data"
+  },
+  "rebootUx": {
+    "preflight_title": "AUTO REBOOT PREFLIGHT",
+    "safety_gates": "Safety gates",
+    "immutable": "Immutable preflight snapshot",
+    "reservations": "Reservations enforced",
+    "topology_order": "Topology-aware order",
+    "preflight_execution": "Preflight before execution",
+    "no_guessed_credentials": "No guessed credentials",
+    "control_ready": "CONTROL READY",
+    "verification_required": "Verification required"
+  },
+  "uxR7": {
+    "managed_kpis": {
+      "managed": "Managed",
+      "total_inventory": "Total inventory",
+      "visible": "Visible",
+      "active_filter": "active filter",
+      "active_filters": "active filters",
+      "no_filters": "No active filters",
+      "monitoring_fresh": "Monitoring fresh",
+      "current_monitoring": "Current monitoring data",
+      "needs_attention": "Needs attention",
+      "attention_hint": "Stale / unknown / source error"
+    },
+    "smart_targeting": "Smart targeting",
+    "classification_control": "Classification & control",
+    "group_inventory": "Group inventory",
+    "total": "Total",
+    "roles": "Roles",
+    "locations": "Locations",
+    "firmware": "Firmware",
+    "tags": "Tags"
+  },
+  "d1": {
+    "accessDenied": "Access denied",
+    "accessDeniedHint": "Your account does not have permission to open this page.",
+    "backDashboard": "Back to dashboard",
+    "confirmTitle": "Please confirm",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "enterValue": "Enter value",
+    "continue": "Continue"
+  },
+  "product": {
+    "platform": "Platform",
+    "tagline": "Professional Network Intelligence & Management Platform",
+    "summary": "Core-X is a professional network intelligence and management platform developed by JMS for centralized visibility, monitoring, discovery, topology awareness, operational control, automation, incident awareness, and infrastructure management.",
+    "capabilities": "Core capabilities",
+    "discovery": "Intelligent network discovery",
+    "management": "Device management",
+    "monitoring": "Availability monitoring",
+    "topology": "Network topology",
+    "geography": "Geographic organization",
+    "automation": "Operational automation",
+    "incidents": "Incident awareness",
+    "notifications": "Notification management",
+    "access": "Secure access management",
+    "backup": "Backup and restore",
+    "companyDescription": "JMS develops professional software for clear, reliable infrastructure operations.",
+    "developedBy": "Developed by JMS",
+    "developerRole": "Founder, Developer & System Architect",
+    "engineeredBy": "Engineered by Abo Jaser",
+    "version": "Version",
+    "license": "Product License",
+    "licenseTitle": "Core-X Product License",
+    "licenseUnavailable": "The approved software license agreement has not been supplied with this release package. Contact JMS for the authorized agreement.",
+    "backAbout": "Back to About",
+    "licenseLoading": "Loading license…",
+    "licenseState": "State",
+    "licensePlan": "Plan",
+    "licenseId": "License ID",
+    "licenseHost": "Host ID",
+    "licenseExpires": "License / trial expires",
+    "licenseLease": "Offline time remaining",
+    "licenseLastVerified": "Last online verification",
+    "licenseExecution": "Operational control",
+    "licenseAllowed": "Allowed",
+    "licenseRestricted": "Restricted",
+    "licenseActivation": "Activation & verification",
+    "licenseActivationHint": "First activation requires the licensing service. After verification, Core-X can continue offline only until the signed lease expires.",
+    "licenseActivationCode": "Activation code",
+    "licenseActivationOptional": "Optional for automatic trial activation",
+    "licenseActivate": "Activate / apply code",
+    "licenseVerifyNow": "Verify now",
+    "licensePolicy": "Trial: 6 calendar months · Paid: monthly or annual · Offline lease: up to 6 days",
+    "licenseUpdated": "License updated successfully.",
+    "licenseVerified": "License verification completed.",
+    "licenseBadgeLocked": "LICENSE LOCKED",
+    "licenseBadgeCheck": "LICENSE CHECK",
+    "licenseBadgeTrial": "TRIAL",
+    "licenseAdminRequired": "Administrator access is required to activate or refresh the license."
+  },
+  "traffic": {
+    "eyebrow": "Network Observability",
+    "title": "Traffic Monitoring",
+    "subtitle": "Device-centric bandwidth, usage and plan monitoring for managed MikroTik infrastructure.",
+    "period": "Reporting period",
+    "periods": {
+      "24h": "Last 24 hours",
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      "today": "Today",
+      "month": "This month",
+      "custom": "Custom range"
+    },
+    "roles": {
+      "aggregation": "Internet Aggregation / Load Balancer",
+      "switch": "MikroTik Switch",
+      "server": "Core Distribution Router"
+    },
+    "purposes": {
+      "uplink": "Internet Uplink",
+      "egress": "Network Egress",
+      "switch_port": "Switch Port",
+      "observe": "Observe Only"
+    },
+    "actions": {
+      "collect_now": "Collect Now",
+      "save_device": "Save Monitoring Profile",
+      "discover_interfaces": "Discover Interfaces",
+      "save": "Save"
+    },
+    "device": {
+      "title": "Managed Device",
+      "help": "Traffic Monitoring can only be attached to devices already approved in Managed Devices.",
+      "managed_device": "Managed device",
+      "monitoring_role": "Monitoring role",
+      "poll_interval": "Collection interval",
+      "enabled": "Enable continuous traffic collection",
+      "no_ip": "No IPv4 address",
+      "collector_source": "Collector source",
+      "collector": "Collector",
+      "collector_value": "RouterOS Native API",
+      "collector_security": "Native RouterOS API over TCP, default port 8728. No certificate setup is required. Use it only on a trusted management network; traffic collection does not use web or SSH management transports.",
+      "api_port": "API port"
+    },
+    "overview": {
+      "title": "Traffic Overview",
+      "help": "Current monitored scope for the selected device and reporting period.",
+      "monitored_interfaces": "Monitored interfaces",
+      "total_usage": "Total transferred",
+      "aggregate_rate": "Current aggregate rate",
+      "peak_rate": "Peak interface rate",
+      "combined_uplink_usage": "Combined uplink usage",
+      "combined_uplink_rate": "Combined uplink rate",
+      "egress_usage": "Network egress usage",
+      "port_traffic": "Observed port traffic",
+      "combined_port_rate": "Combined current port load",
+      "server_uplink_usage": "Server uplink usage",
+      "server_uplink_rate": "Server uplink rate"
+    },
+    "interfaces": {
+      "title": "Interface Monitoring",
+      "aggregation_help": "Classify physical links as Internet uplinks, network egress or observation-only sources.",
+      "switch_help": "Select switch ports to measure total transferred data, average rate and current load.",
+      "empty": "Discover interfaces to start configuring monitoring.",
+      "plan_note": "Plan quota and renewal settings apply only to Internet uplinks. Core-X raises in-app warnings when remaining quota reaches 10% and 5%.",
+      "server_help": "Monitor upstream, egress and observed interfaces on MikroTik network servers without customer-level accounting in this phase."
+    },
+    "analytics": {
+      "title": "Usage & Capacity Analytics",
+      "help": "Historical totals and rate calculations are derived from stored counter deltas and survive RouterOS counter resets.",
+      "empty": "No collected samples are available for monitored interfaces yet."
+    },
+    "columns": {
+      "interface": "Interface",
+      "monitor": "Monitor",
+      "purpose": "Purpose",
+      "label": "Label / Provider",
+      "plan": "Plan quota",
+      "capacity": "Link capacity",
+      "renewal": "Renewal day",
+      "action": "Action"
+    },
+    "placeholders": {
+      "label": "Operational label",
+      "provider": "Provider / circuit"
+    },
+    "metrics": {
+      "total": "Transferred",
+      "average": "Average rate",
+      "current": "Current rate",
+      "peak": "Peak rate",
+      "capacity_utilization": "Current capacity utilization",
+      "plan_used": "Plan used",
+      "remaining": "Remaining",
+      "renewal_cycle": "Cycle {{start}} → {{end}}",
+      "samples": "{{count}} samples",
+      "counter_resets": "{{count}} counter resets handled",
+      "daily_average": "Average daily usage",
+      "daily_budget": "Daily budget to renewal",
+      "projected_exhaustion": "Projected exhaustion",
+      "provider_remaining": "Provider reported remaining",
+      "variance": "Balance variance",
+      "received": "Received",
+      "sent": "Sent",
+      "provider_estimated_now": "Estimated provider balance now",
+      "balance_as_of": "Reported {{date}}"
+    },
+    "status": {
+      "configured": "Configured",
+      "not_configured": "Not configured",
+      "up": "UP",
+      "down": "DOWN",
+      "unknown": "UNKNOWN"
+    },
+    "messages": {
+      "device_saved": "Monitoring profile saved.",
+      "interfaces_loaded": "RouterOS interfaces loaded.",
+      "sample_saved": "Traffic sample collected.",
+      "interface_saved": "Monitoring settings saved for {{name}}."
+    },
+    "errors": {
+      "load": "Traffic Monitoring",
+      "save": "Save failed",
+      "connection": "Device connection failed",
+      "poll": "Traffic collection failed"
+    },
+    "forecast": {
+      "on_track": "On track",
+      "at_risk": "May finish early",
+      "insufficient_data": "Building baseline"
+    },
+    "fields": {
+      "plan_quota": "Plan quota",
+      "quota_meter": "Quota meter",
+      "provider_remaining": "Provider reported remaining",
+      "from": "From",
+      "to": "To",
+      "alert_thresholds": "Remaining quota alerts"
+    },
+    "quota_meter": {
+      "total": "RX + TX",
+      "rx": "RX only",
+      "tx": "TX only"
+    },
+    "reconciliation": {
+      "matched": "Matched",
+      "difference": "Difference"
+    },
+    "balance_source": {
+      "calculated": "Calculated from Core-X observations",
+      "provider_anchor": "Provider balance anchor + Core-X usage"
+    }
+  }
+}

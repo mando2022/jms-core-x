@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+*.gif -text
+*.png -text

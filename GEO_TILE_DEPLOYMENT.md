@@ -1,0 +1,7 @@
+# Geographic map tiles
+
+Geo Map defaults to **Offline** and does not request third-party tiles until a user explicitly selects a provider. The device and Location markers remain visible on the plain background. Selecting **OpenStreetMap (external)** requests only tiles in the current view from `https://tile.openstreetmap.org/{z}/{x}/{y}.png`. OSM attribution remains visible. Browser requests use `referrerPolicy="origin"`, retaining the required Referer; normal browser caching is used. No tile prefetch or bulk download is implemented.
+
+For a separately hosted XYZ provider, edit the deployed `frontend-v2/dist/geo-tiles.js` (source: `frontend-v2/public/geo-tiles.js`) to supply a public URL template containing `{z}`, `{x}`, `{y}` and its required attribution. This file is public browser configuration: **never include secrets or private API keys**. A local provider URL or an organization proxy can be used if the deployment operator has permission and meets provider terms. Source or topology data need no rebuild for a deployed provider change; clients must reload the page.
+
+External tile providers receive the client's network information and requested geographic tile areas. Check the provider's privacy and usage policy before enabling it. The public OSM provider requires visible attribution, a valid browser Referer, normal caching, and no prefetch/scraping. See https://operations.osmfoundation.org/policies/tiles/ .

@@ -1,0 +1,5 @@
+.cxMaintenanceAlert { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin: 14px 0; padding: 16px 20px; border: 1px solid rgba(251,191,36,.4); border-radius: 14px; background: rgba(251,191,36,.08); color: #fcd34d; text-decoration: none; }
+.cxMaintenanceAlert span { display: grid; gap: 5px; }
+.cxMaintenanceAlert small { color: var(--text-secondary, #cbd5e1); }
+.cxMaintenanceAlert:hover { border-color: #fbbf24; background: rgba(251,191,36,.12); }
+.cxMaintenanceAlert:focus-visible { outline: 2px solid #fbbf24; outline-offset: 3px; }
