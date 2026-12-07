@@ -1,10 +1,15 @@
 [CmdletBinding()]
-param([string]$Destination)
+param(
+    [string]$Destination,
+    [ValidateSet('x64', 'x86')]
+    [string]$Architecture = 'x64'
+)
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent $PSScriptRoot
-$id = 'CoreX-JMS-REV28-Windows-x64-QA-ONLY'
+$goArch = @{ x64 = 'amd64'; x86 = '386' }[$Architecture]
+$id = "CoreX-JMS-REV28-Windows-$Architecture-QA-ONLY"
 if (-not $Destination) { $Destination = Join-Path $Root 'release' }
 [IO.Directory]::CreateDirectory($Destination) | Out-Null
 $Destination = (Resolve-Path -LiteralPath $Destination).Path
@@ -37,7 +42,7 @@ try {
     } finally { Pop-Location }
 
     $env:GOOS = 'windows'
-    $env:GOARCH = 'amd64'
+    $env:GOARCH = $goArch
     $env:CGO_ENABLED = '0'
     Invoke-Step 'go' @('vet', './cmd/...', './internal/...')
     [IO.Directory]::CreateDirectory($stage) | Out-Null
@@ -58,7 +63,7 @@ try {
         Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination (Join-Path $stage $name)
     }
     $manifest = [ordered]@{
-        product = 'Core-X'; version = '2.0.2-rev28'; edition = 'loopback QA only';
+        product = 'Core-X'; version = '2.0.2-rev28'; edition = 'loopback QA only'; architecture = $Architecture;
         license_enforcement = $false; go = $goVersion; node = $nodeVersion; files = [ordered]@{};
     }
     Get-ChildItem -LiteralPath $stage -Recurse -File | Sort-Object FullName | ForEach-Object {
