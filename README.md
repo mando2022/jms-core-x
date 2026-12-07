@@ -1,6 +1,12 @@
 # Core-X for JMS
 
-[دليل الاستخدام بالعربية](README.ar.md)
+<div dir="rtl" lang="ar">
+
+**[افتح الدليل العربي المصوّر](README.ar.md)**
+
+خطوات تشغيل نسخة التجربة على Windows، وإضافة الأجهزة، وقراءة خريطة الشبكة.
+
+</div>
 
 Self-hosted network monitoring and device operations for local ISPs and network operators. Core-X combines discovery, inventory, topology, traffic, alerts, and maintenance in one web interface. The current source is **2.0.2 REV28**.
 
