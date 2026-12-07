@@ -1,5 +1,7 @@
 # Core-X for JMS
 
+[دليل الاستخدام بالعربية](README.ar.md)
+
 Self-hosted network monitoring and device operations for local ISPs and network operators. Core-X combines discovery, inventory, topology, traffic, alerts, and maintenance in one web interface. The current source is **2.0.2 REV28**.
 
 - **Inventory and topology:** assign device roles, tags and sites; link upstream and downstream devices across sites; distinguish confirmed outages from devices that could be affected.
