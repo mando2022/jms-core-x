@@ -9,6 +9,34 @@ Self-hosted network monitoring and device operations for local ISPs and network 
 
 Core-X is built with Go, React, TypeScript, and SQLite. The full application targets **Windows x64**. The separate JMS license service runs on Windows or Linux. Npcap is used for Windows packet-capture discovery; it is not required to start Core-X.
 
+## Screenshots
+
+Core-X **2.0.2 REV28** running with a sample ISP network.
+
+### Sign in
+
+Use a Core-X account to open the network operations console.
+
+![Core-X sign-in page with username and password fields](docs/screenshots/sign-in.webp)
+
+### Dashboard
+
+Review core device reachability, open incidents, and operations in one view.
+
+![Core-X dashboard showing device health, incidents, and the Operations Control Center](docs/screenshots/dashboard.webp)
+
+### Managed devices
+
+Check firmware, site, role, and monitoring status for each device in the inventory.
+
+![Core-X managed device inventory showing firmware, site, role, and status](docs/screenshots/managed-devices.webp)
+
+### Network map
+
+Follow upstream and downstream links across sites and locate offline devices.
+
+![Core-X network map showing three sites and a disconnected device marked offline](docs/screenshots/network-map.webp)
+
 ## Build and try it from source
 
 Install **Go 1.27.4**, the **Node.js 22.23.5** version in [`frontend-v2/.nvmrc`](frontend-v2/.nvmrc), and **PowerShell 7**. In PowerShell:
